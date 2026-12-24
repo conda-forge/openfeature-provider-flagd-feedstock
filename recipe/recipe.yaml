@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.1"
+  version: "0.6.2"
 
 package:
   name: openfeature-provider-flagd
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/openfeature-provider-flagd/openfeature_provider_flagd-${{ version }}.tar.gz
-  sha256: f6a3f9b9873923f0ba8cae10248f3503e1f6929b5b60909f54677cdb8868f4b8
+  sha256: c3577627f372572630c6686f6380773a9f5448f16a0d0630560a36a7bf02b5fb
 
 build:
   number: 0
