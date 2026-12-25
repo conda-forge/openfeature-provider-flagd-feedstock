@@ -21,8 +21,10 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - hatchling # https://github.com/open-feature/python-sdk-contrib/blob/main/providers/openfeature-provider-flagd/pyproject.toml#L50
-    - hatch-protobuf # [tool.hatch.build.hooks.protobuf]
+    - hatchling
+    # https://github.com/open-feature/python-sdk-contrib/blob/main/providers/openfeature-provider-flagd/pyproject.toml#L50
+    - hatch-protobuf
+    # [tool.hatch.build.hooks.protobuf]
     - grpcio-tools 1.82.1.*
     - mypy-protobuf >=3,<4
     - protobuf >=7.35.1,<8.0.0
