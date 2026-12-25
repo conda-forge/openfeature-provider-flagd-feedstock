@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.6.1"
+  version: "0.6.2"
 
 package:
   name: openfeature-provider-flagd
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/openfeature-provider-flagd/openfeature_provider_flagd-${{ version }}.tar.gz
-  sha256: f6a3f9b9873923f0ba8cae10248f3503e1f6929b5b60909f54677cdb8868f4b8
+  sha256: c3577627f372572630c6686f6380773a9f5448f16a0d0630560a36a7bf02b5fb
 
 build:
   number: 0
@@ -22,18 +22,20 @@ requirements:
     - python ${{ python_min }}.*
     - pip
     - hatchling
+    # https://github.com/open-feature/python-sdk-contrib/blob/main/providers/openfeature-provider-flagd/pyproject.toml#L50
     - hatch-protobuf
+    # [tool.hatch.build.hooks.protobuf]
     - grpcio-tools 1.82.1.*
     - mypy-protobuf >=3,<4
     - protobuf >=7.35.1,<8.0.0
   run:
     - python >=${{ python_min }}
-    - cachebox >=5.1.0,<6.0.0
-    - grpcio >=1.82.1
-    - openfeature-flagd-core >=2.0.0,<3
     - openfeature-sdk >=0.8.2
+    - openfeature-flagd-core >=2.1.0,<3
+    - grpcio >=1.82.1
     - protobuf >=7.35.1,<8.0.0
     - pyyaml >=6.0.1
+    - cachebox >=5.1.0,<6.0.0
 
 tests:
   - python:
